@@ -1,0 +1,11 @@
+{
+  "name": "AetherOS",
+  "short_name": "AetherOS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1425",
+  "theme_color": "#101a2d",
+  "description": "A polished browser-based desktop environment."
+}
