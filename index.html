@@ -54,4 +54,4 @@ $('#search').oninput=e=>drawApps(e.target.value);$('#quickBtn').onclick=()=>$('#
 if(localStorage.aetherTheme==='light')document.body.classList.add('light');if(localStorage.aetherWall) $('.desk').style.backgroundImage='linear-gradient(#07132655,#07132655),url('+localStorage.aetherWall+')';if(localStorage.aetherAccent)document.documentElement.style.setProperty('--a',localStorage.aetherAccent);
 function tick(){let d=new Date();$('#time').textContent=d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});$('#date').textContent=d.toLocaleDateString([],{month:'short',day:'numeric'})}tick();setInterval(tick,1000);shell();
 })();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></body></html>
